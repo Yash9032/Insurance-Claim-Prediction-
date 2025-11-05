@@ -1,0 +1,4 @@
+age,sex,weight,bmi,hereditary_diseases,job_title,city,bloodpressure,smoker,diabetes,bmi_category,regular_ex,claim
+25,male,70,24.07,NoDisease,Engineer,Rajasthan,120,0,0,normal,0,5000
+45,male,70,26.67,Diabetes,Labour,Rajasthan,60,1,1,overweight,0,12340
+35,female,60,26.47,NoDisease,House Wife,Pune,60,0,0,overweight,0,12700
